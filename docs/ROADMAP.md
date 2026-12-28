@@ -1,6 +1,7 @@
 # Roadmap
 
 ## Implemented
+- Initial worked examples and four deterministic analyzers, registry v1, English keyword discovery fallback, lifecycle event helpers and chat presentation instructions. Unit tests authored; real-client activation, CI and measured savings pending.
 - First advanced reference expansion: 19 focused topic guides across four skills, with selective loading indexes. Further examples, tools and practical evaluation remain pending.
 - Four usable instruction-based skills with domain references, decision workflows and three evaluation cases each.
 - Structural validation and CI configuration.

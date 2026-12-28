@@ -26,3 +26,6 @@ Read only the topic matching the diagnosed problem; do not load this entire dire
 - typography color: [method](references/typography-color.md)
 - interaction: [method](references/interaction.md)
 - data display: [method](references/data-display.md)
+
+## Execution and presentation
+For a worked example read [workflow](examples/workflow.md) only if useful. For deterministic calculations use [tool instructions](scripts/README.md) when applicable. When actually activated, announce **Frontend Design — Running** with a short reason; on completion report Completed, Failed or Skipped and one evidence/limitation line. Do not claim checks not performed. Prefer native client indicators when available; avoid duplicate announcements.

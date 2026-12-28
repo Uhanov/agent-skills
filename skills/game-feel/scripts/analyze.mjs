@@ -1,0 +1,4 @@
+import {readFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+export function analyze(x){if(!Array.isArray(x.samples)||!x.samples.length||x.samples.length>100000||x.samples.some(v=>!Number.isFinite(v)||v<0)||!Number.isFinite(x.budgetMs)||x.budgetMs<=0)throw Error('invalid samples or budget');const a=[...x.samples].sort((a,b)=>a-b),q=p=>a[Math.ceil(p*a.length)-1];return {count:a.length,median:q(.5),p95:q(.95),max:a.at(-1),overBudget:a.filter(v=>v>x.budgetMs).length,unit:'ms',limitation:'Software timing samples, not physical input-to-photon latency.'};}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){try{const raw=readFileSync(process.argv[2]??0,'utf8');if(raw.length>8000000)throw Error('input too large');console.log(JSON.stringify(analyze(JSON.parse(raw))));}catch(e){console.error(String(e.message));process.exitCode=1;}}

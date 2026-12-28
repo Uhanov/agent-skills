@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "icon": "palette",
+      "color": "#8b5cf6",
+      "keywords": [
+        "layout",
+        "typography",
+        "responsive",
+        "design",
+        "interface",
+        "dashboard"
+      ],
+      "path": "skills/frontend-design/SKILL.md"
+    },
+    {
+      "id": "visual-qa",
+      "name": "Visual QA",
+      "icon": "scan-eye",
+      "color": "#2563eb",
+      "keywords": [
+        "screenshot",
+        "visual qa",
+        "overflow",
+        "clipping",
+        "browser review",
+        "visual regression"
+      ],
+      "path": "skills/visual-qa/SKILL.md"
+    },
+    {
+      "id": "game-feel",
+      "name": "Game Feel",
+      "icon": "gamepad-2",
+      "color": "#d97706",
+      "keywords": [
+        "animation",
+        "input latency",
+        "game feel",
+        "kick feedback",
+        "haptics",
+        "frame pacing"
+      ],
+      "path": "skills/game-feel/SKILL.md"
+    },
+    {
+      "id": "game-balancing",
+      "name": "Game Balancing",
+      "icon": "scale",
+      "color": "#059669",
+      "keywords": [
+        "difficulty",
+        "balance",
+        "reward",
+        "economy",
+        "solvability",
+        "simulation"
+      ],
+      "path": "skills/game-balancing/SKILL.md"
+    }
+  ]
+}

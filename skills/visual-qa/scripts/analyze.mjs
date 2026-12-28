@@ -1,0 +1,4 @@
+import {readFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+export function analyze(x){if(!Array.isArray(x.elements)||x.elements.length>10000||!Number.isFinite(x.viewportWidth)||x.viewportWidth<=0)throw Error('invalid geometry');const findings=[];for(const e of x.elements){if(!Number.isFinite(e.left)||!Number.isFinite(e.right)||e.right<e.left)throw Error('invalid bounds');if(!e.intentional&&(e.left< -1||e.right>x.viewportWidth+1))findings.push({id:String(e.id??'').slice(0,120),left:e.left,right:e.right});}return {count:findings.length,findings:findings.slice(0,20),limitation:'Geometry signals only; inspect rendered images.'};}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){try{const raw=readFileSync(process.argv[2]??0,'utf8');if(raw.length>8000000)throw Error('input too large');console.log(JSON.stringify(analyze(JSON.parse(raw))));}catch(e){console.error(String(e.message));process.exitCode=1;}}
