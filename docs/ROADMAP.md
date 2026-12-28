@@ -47,3 +47,6 @@ Implemented project-local preview/apply installer with explicit client profiles,
 
 ## Presentation 2.0
 Implemented registry-backed lifecycle reducer, duplicate suppression, compact Markdown snapshots, transition validation and tests. Native chat integration and orchestrator event wiring remain pending.
+
+## Smart Discovery 2.0
+Implemented Unicode word/phrase matching, phrase ranking, expanded EN/RU/DE vocabulary and explicit exclusions with regression tests. Semantic intent remains host responsibility; real-client evaluation pending.

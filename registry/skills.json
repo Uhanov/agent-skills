@@ -13,7 +13,11 @@
         "design",
         "interface",
         "dashboard",
-        "дизайн"
+        "дизайн",
+        "интерфейс",
+        "адаптивный",
+        "верстка",
+        "oberfläche"
       ],
       "path": "skills/frontend-design/SKILL.md"
     },
@@ -29,7 +33,11 @@
         "clipping",
         "browser review",
         "visual regression",
-        "скриншот"
+        "скриншот",
+        "визуальная проверка",
+        "переполнение",
+        "screenshot comparison",
+        "bildschirmfoto"
       ],
       "path": "skills/visual-qa/SKILL.md"
     },
@@ -45,7 +53,10 @@
         "kick feedback",
         "haptics",
         "frame pacing",
-        "анимация"
+        "анимация",
+        "игровое управление",
+        "анимация удара",
+        "spielgefühl"
       ],
       "path": "skills/game-feel/SKILL.md"
     },
@@ -61,7 +72,10 @@
         "economy",
         "solvability",
         "simulation",
-        "сложность"
+        "сложность",
+        "баланс игры",
+        "игровая экономика",
+        "schwierigkeitsgrad"
       ],
       "path": "skills/game-balancing/SKILL.md"
     },
@@ -75,7 +89,10 @@
         "nuxt",
         "hydration",
         "pinia",
-        "гидратация"
+        "гидратация",
+        "реактивность",
+        "vue 3",
+        "nuxt 4"
       ],
       "path": "skills/vue-nuxt-engineering/SKILL.md"
     },
@@ -89,7 +106,10 @@
         "profiling",
         "memory leak",
         "bundle size",
-        "производительность"
+        "производительность",
+        "утечка памяти",
+        "оптимизация скорости",
+        "speicherleck"
       ],
       "path": "skills/performance-optimization/SKILL.md"
     },
@@ -103,7 +123,10 @@
         "sound effect",
         "music playback",
         "audio feedback",
-        "звук"
+        "звук",
+        "звуковые эффекты",
+        "игровая музыка",
+        "soundeffekte"
       ],
       "path": "skills/game-audio/SKILL.md"
     },
@@ -117,7 +140,9 @@
         "onboarding level",
         "encounter",
         "level progression",
-        "дизайн уровней"
+        "дизайн уровней",
+        "игровые уровни",
+        "levelgestaltung"
       ],
       "path": "skills/game-level-design/SKILL.md"
     },
@@ -131,7 +156,10 @@
         "authorization",
         "vulnerability",
         "access control",
-        "авторизация"
+        "авторизация",
+        "права доступа",
+        "уязвимость",
+        "zugriffskontrolle"
       ],
       "path": "skills/security-audit/SKILL.md"
     },
@@ -145,7 +173,10 @@
         "integration test",
         "e2e",
         "regression test",
-        "регрессия"
+        "регрессия",
+        "юнит тест",
+        "тестирование",
+        "regressionstest"
       ],
       "path": "skills/testing-engineering/SKILL.md"
     },
@@ -159,7 +190,9 @@
         "app store",
         "google play",
         "mobile release",
-        "мобильный релиз"
+        "мобильный релиз",
+        "релиз приложения",
+        "app veröffentlichen"
       ],
       "path": "skills/mobile-app-release/SKILL.md"
     },
@@ -173,7 +206,10 @@
         "sitemap",
         "canonical",
         "indexing",
-        "индексация"
+        "индексация",
+        "карта сайта",
+        "поисковая оптимизация",
+        "suchmaschinenoptimierung"
       ],
       "path": "skills/seo-optimization/SKILL.md"
     },
@@ -187,7 +223,10 @@
         "api endpoint",
         "transaction",
         "database migration",
-        "миграция базы"
+        "миграция базы",
+        "транзакция",
+        "серверный api",
+        "datenbankmigration"
       ],
       "path": "skills/backend-engineering/SKILL.md"
     },
@@ -201,7 +240,10 @@
         "ci/cd",
         "deployment",
         "container",
-        "деплой"
+        "деплой",
+        "развертывание",
+        "контейнеризация",
+        "bereitstellung"
       ],
       "path": "skills/devops-engineering/SKILL.md"
     },
@@ -215,7 +257,10 @@
         "embedding",
         "pgvector",
         "retrieval",
-        "эмбеддинги"
+        "эмбеддинги",
+        "векторный поиск",
+        "векторная база",
+        "vektorsuche"
       ],
       "path": "skills/rag-engineering/SKILL.md"
     },
@@ -229,7 +274,10 @@
         "activation",
         "retention",
         "product analytics",
-        "удержание"
+        "удержание",
+        "продуктовая аналитика",
+        "воронка конверсии",
+        "kundenbindung"
       ],
       "path": "skills/saas-product/SKILL.md"
     },
@@ -243,7 +291,10 @@
         "mesh",
         "uv mapping",
         "gltf",
-        "текстуры"
+        "текстуры",
+        "3d модель",
+        "трехмерная модель",
+        "3d modell"
       ],
       "path": "skills/game-3d/SKILL.md"
     },
@@ -257,7 +308,9 @@
         "store listing",
         "app screenshots",
         "app keywords",
-        "описание в магазине"
+        "описание в магазине",
+        "оптимизация app store",
+        "store eintrag"
       ],
       "path": "skills/aso-optimization/SKILL.md"
     },
@@ -270,7 +323,9 @@
         "code review",
         "review diff",
         "pull request review",
-        "ревью кода"
+        "ревью кода",
+        "проверка кода",
+        "codeprüfung"
       ],
       "path": "skills/code-review/SKILL.md"
     },
@@ -285,7 +340,10 @@
         "root cause",
         "crash",
         "unexpected error",
-        "отладка"
+        "отладка",
+        "поиск причины ошибки",
+        "исправить баг",
+        "fehlersuche"
       ],
       "path": "skills/debugging/SKILL.md"
     }
