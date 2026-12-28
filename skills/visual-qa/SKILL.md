@@ -13,3 +13,11 @@ description: Inspect rendered interfaces and games for responsive defects, scree
 5. Report each finding with severity, reproduction, expected/actual, environment and evidence. Do not change code unless authorized. Rerun affected checks after fixes; do not silently update baselines.
 
 Respect project rules, permissions and verification budgets. Evaluation scenarios are in [evals/case.md](evals/case.md); do not run them automatically during unrelated tasks.
+
+## Selective reference loading
+Read only the topic matching the diagnosed problem; do not load this entire directory. Existing guide is the general fallback.
+
+- capture: [method](references/capture.md)
+- geometry: [method](references/geometry.md)
+- interaction: [method](references/interaction.md)
+- triage: [method](references/triage.md)

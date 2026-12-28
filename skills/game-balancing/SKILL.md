@@ -13,3 +13,12 @@ description: Analyze and tune game difficulty, level progression, scoring, rewar
 5. Report sample sizes, denominators, distributions, uncertainty and tradeoffs. If simulator or telemetry is unavailable, state what remains unverified. Human playtesting is required for claims about enjoyment.
 
 Respect project rules, permissions and verification budgets. Evaluation scenarios are in [evals/case.md](evals/case.md); do not run them automatically during unrelated tasks.
+
+## Selective reference loading
+Read only the topic matching the diagnosed problem; do not load this entire directory. Existing guide is the general fallback.
+
+- difficulty: [method](references/difficulty.md)
+- simulation: [method](references/simulation.md)
+- statistics: [method](references/statistics.md)
+- economy: [method](references/economy.md)
+- playtesting: [method](references/playtesting.md)

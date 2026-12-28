@@ -1,6 +1,7 @@
 # Roadmap
 
 ## Implemented
+- First advanced reference expansion: 19 focused topic guides across four skills, with selective loading indexes. Further examples, tools and practical evaluation remain pending.
 - Four usable instruction-based skills with domain references, decision workflows and three evaluation cases each.
 - Structural validation and CI configuration.
 

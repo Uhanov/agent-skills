@@ -13,3 +13,13 @@ description: Improve game controls, responsiveness, animation, impact, sound and
 5. Compare identical scenarios before and after; report measured timing separately from perceived feel. If no runtime is available, mark feel unverified.
 
 Respect project rules, permissions and verification budgets. Evaluation scenarios are in [evals/case.md](evals/case.md); do not run them automatically during unrelated tasks.
+
+## Selective reference loading
+Read only the topic matching the diagnosed problem; do not load this entire directory. Existing guide is the general fallback.
+
+- input: [method](references/input.md)
+- movement: [method](references/movement.md)
+- animation: [method](references/animation.md)
+- impact: [method](references/impact.md)
+- audio mobile: [method](references/audio-mobile.md)
+- performance: [method](references/performance.md)

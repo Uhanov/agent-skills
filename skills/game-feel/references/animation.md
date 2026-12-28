@@ -1,0 +1,3 @@
+# animation
+
+Choose easing by intent: ease-out for immediate response, ease-in-out for deliberate transitions, linear for constant-speed signals. Example ease-out cubic: 1-(1-t)^3 for t clamped to [0,1]. Anticipation communicates intent, squash/stretch communicates force, follow-through communicates momentum; avoid delaying accepted input merely for anticipation. Overshoot is cosmetic unless explicitly part of physics. Start with short effects and tune against actual recordings rather than universal durations. Cancel previous tweens and clean up callbacks on interruption. Source: https://easings.net/

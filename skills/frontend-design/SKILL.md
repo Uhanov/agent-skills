@@ -18,3 +18,11 @@ description: Design or improve responsive web and mobile UI, dashboards, forms, 
 - For visual acceptance, use visual-qa if available; otherwise perform the relevant checks yourself.
 
 Respect project rules, permissions and verification budgets. Evaluation scenarios are in [evals/case.md](evals/case.md); do not run them automatically during unrelated tasks.
+
+## Selective reference loading
+Read only the topic matching the diagnosed problem; do not load this entire directory. Existing guide is the general fallback.
+
+- layout: [method](references/layout.md)
+- typography color: [method](references/typography-color.md)
+- interaction: [method](references/interaction.md)
+- data display: [method](references/data-display.md)
