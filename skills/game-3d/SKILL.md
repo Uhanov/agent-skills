@@ -12,3 +12,5 @@ description: Help with Game meshes, materials, UVs, lighting and real-time asset
 5. Announce **Game 3D — Running** only when activated; finish with Completed, Failed or Skipped and a concise reason. Prefer native indicators, avoid duplication.
 
 Do not load unrelated skills or evaluation cases. Never sacrifice mandatory verification to save tokens.
+
+For complex diagnosis, selectively read [diagnostic decisions](references/diagnostics.md); skip for routine tasks.

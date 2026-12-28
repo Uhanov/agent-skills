@@ -34,3 +34,7 @@
 - Test client-specific discovery and installation.
 - Optional Agent Orchestrator selection and provenance.
 - Evaluate marketplace distribution including Agensi.
+
+## Diagnostic and composition expansion
+- Implemented: twenty-skill registry, bounded English/Russian keyword selection, primary/support roles, composition policy, sixteen focused diagnostic guides.
+- Pending: deeper examples, additional deterministic analyzers where useful, native client installation verification, actual orchestrator integration, comparative evaluation and release.

@@ -12,3 +12,5 @@ description: Help with APIs, database transactions, concurrency and backend reli
 5. Announce **Backend Engineering — Running** only when activated; finish with Completed, Failed or Skipped and a concise reason. Prefer native indicators, avoid duplication.
 
 Do not load unrelated skills or evaluation cases. Never sacrifice mandatory verification to save tokens.
+
+For complex diagnosis, selectively read [diagnostic decisions](references/diagnostics.md); skip for routine tasks.
