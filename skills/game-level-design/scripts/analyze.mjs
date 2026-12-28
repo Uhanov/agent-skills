@@ -1,0 +1,6 @@
+import {readFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+function series(a,signed=false){if(!Array.isArray(a)||!a.length||a.length>100000||a.some(v=>!Number.isFinite(v)||(!signed&&v<0)))throw Error('invalid samples');return a;}
+function stats(a){const s=[...a].sort((a,b)=>a-b);return {count:s.length,p50:s[Math.ceil(s.length*.5)-1],p95:s[Math.ceil(s.length*.95)-1]};}
+export function analyze(x){if(typeof x.start!=='string'||typeof x.goal!=='string'||!Array.isArray(x.edges)||x.edges.length>100000)throw Error('invalid graph');const adj=new Map();for(const e of x.edges){if(!Array.isArray(e)||e.length!==2||e.some(v=>typeof v!=='string'))throw Error('invalid edge');if(!adj.has(e[0]))adj.set(e[0],[]);adj.get(e[0]).push(e[1]);}const q=[x.start],seen=new Set(q);for(let i=0;i<q.length;i++){if(q[i]===x.goal)return {reachable:true,visited:seen.size};for(const v of adj.get(q[i])??[])if(!seen.has(v)){seen.add(v);q.push(v);}}return {reachable:false,visited:seen.size};}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){try{const raw=readFileSync(process.argv[2]??0,'utf8');if(raw.length>8000000)throw Error('input too large');console.log(JSON.stringify(analyze(JSON.parse(raw))));}catch(e){console.error(String(e.message));process.exitCode=1;}}

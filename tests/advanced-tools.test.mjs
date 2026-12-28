@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {analyze as a0} from '../skills/performance-optimization/scripts/analyze.mjs';
+test('performance-optimization',()=>{assert.equal(a0({"baseline":[20,30],"candidate":[10,20]})["p95Delta"],-10);assert.throws(()=>a0({}));});
+import {analyze as a1} from '../skills/rag-engineering/scripts/analyze.mjs';
+test('rag-engineering',()=>{assert.equal(a1({"k":2,"queries":[{"relevant":["a","b"],"retrieved":["c","a"]}]})["recallAtK"],0.5);assert.throws(()=>a1({}));});
+import {analyze as a2} from '../skills/security-audit/scripts/analyze.mjs';
+test('security-audit',()=>{assert.equal(a2({"cases":[{"id":"cross-tenant","expected":false,"observed":true}]})["failed"],1);assert.throws(()=>a2({}));});
+import {analyze as a3} from '../skills/seo-optimization/scripts/analyze.mjs';
+test('seo-optimization',()=>{assert.equal(a3({"pages":[{"url":"https://example.com/a","status":200,"noindex":true,"inSitemap":true}]})["conflicts"],1);assert.throws(()=>a3({}));});
+import {analyze as a4} from '../skills/saas-product/scripts/analyze.mjs';
+test('saas-product',()=>{assert.equal(a4({"counts":[100,50,20]})["overall"],0.2);assert.throws(()=>a4({}));});
+import {analyze as a5} from '../skills/game-audio/scripts/analyze.mjs';
+test('game-audio',()=>{assert.equal(a5({"samples":[0,0.5,-1]})["peak"],1);assert.throws(()=>a5({}));});
+import {analyze as a6} from '../skills/game-level-design/scripts/analyze.mjs';
+test('game-level-design',()=>{assert.equal(a6({"start":"a","goal":"c","edges":[["a","b"],["b","c"]]})["reachable"],true);assert.throws(()=>a6({}));});
+import {analyze as a7} from '../skills/game-3d/scripts/analyze.mjs';
+test('game-3d',()=>{assert.equal(a7({"textures":[{"width":4,"height":4,"bytesPerPixel":4,"mipmaps":true}]})["bytes"],84);assert.throws(()=>a7({}));});

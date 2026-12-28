@@ -1,0 +1,6 @@
+import {readFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+function series(a,signed=false){if(!Array.isArray(a)||!a.length||a.length>100000||a.some(v=>!Number.isFinite(v)||(!signed&&v<0)))throw Error('invalid samples');return a;}
+function stats(a){const s=[...a].sort((a,b)=>a-b);return {count:s.length,p50:s[Math.ceil(s.length*.5)-1],p95:s[Math.ceil(s.length*.95)-1]};}
+export function analyze(x){if(!Array.isArray(x.textures)||x.textures.length>10000)throw Error('invalid textures');let bytes=0;for(const t of x.textures){let {width:w,height:h,bytesPerPixel:b}=t;if(![w,h,b].every(Number.isSafeInteger)||w<1||h<1||w>32768||h>32768||b<1||b>16||typeof t.mipmaps!=='boolean')throw Error('invalid texture');for(;;){bytes+=w*h*b;if(!t.mipmaps||(w===1&&h===1))break;w=Math.max(1,Math.floor(w/2));h=Math.max(1,Math.floor(h/2));}}return {bytes,limitation:'Uncompressed estimate; excludes alignment and driver overhead.'};}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){try{const raw=readFileSync(process.argv[2]??0,'utf8');if(raw.length>8000000)throw Error('input too large');console.log(JSON.stringify(analyze(JSON.parse(raw))));}catch(e){console.error(String(e.message));process.exitCode=1;}}
