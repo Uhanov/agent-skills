@@ -1,0 +1,3 @@
+# Skill composition v1
+
+Prefer native semantic discovery. The local selector is a deterministic fallback supporting English and selected Russian terms. It ranks matched phrases, defaults to two skills and 12000 entrypoint bytes, reports skipped candidates and never invokes a model. Bytes are not tokens. Host confirms relevance. Load primary workflow first, supporting skill only for a distinct concern. Project rules and user permissions override skill advice; mandatory gates cannot be weakened. Resolve conflicts by acceptance and evidence, ask owner if material conflict remains. Load references individually. Record actual activation, revision, reported tokens, calls and evidence; unknown metrics remain null. No telemetry transmission.

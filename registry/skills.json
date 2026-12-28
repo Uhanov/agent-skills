@@ -12,7 +12,8 @@
         "responsive",
         "design",
         "interface",
-        "dashboard"
+        "dashboard",
+        "дизайн"
       ],
       "path": "skills/frontend-design/SKILL.md"
     },
@@ -27,7 +28,8 @@
         "overflow",
         "clipping",
         "browser review",
-        "visual regression"
+        "visual regression",
+        "скриншот"
       ],
       "path": "skills/visual-qa/SKILL.md"
     },
@@ -42,7 +44,8 @@
         "game feel",
         "kick feedback",
         "haptics",
-        "frame pacing"
+        "frame pacing",
+        "анимация"
       ],
       "path": "skills/game-feel/SKILL.md"
     },
@@ -57,7 +60,8 @@
         "reward",
         "economy",
         "solvability",
-        "simulation"
+        "simulation",
+        "сложность"
       ],
       "path": "skills/game-balancing/SKILL.md"
     },
@@ -70,7 +74,8 @@
         "vue",
         "nuxt",
         "hydration",
-        "pinia"
+        "pinia",
+        "гидратация"
       ],
       "path": "skills/vue-nuxt-engineering/SKILL.md"
     },
@@ -83,7 +88,8 @@
         "performance",
         "profiling",
         "memory leak",
-        "bundle size"
+        "bundle size",
+        "производительность"
       ],
       "path": "skills/performance-optimization/SKILL.md"
     },
@@ -96,7 +102,8 @@
         "game audio",
         "sound effect",
         "music playback",
-        "audio feedback"
+        "audio feedback",
+        "звук"
       ],
       "path": "skills/game-audio/SKILL.md"
     },
@@ -109,7 +116,8 @@
         "level design",
         "onboarding level",
         "encounter",
-        "level progression"
+        "level progression",
+        "дизайн уровней"
       ],
       "path": "skills/game-level-design/SKILL.md"
     },
@@ -122,7 +130,8 @@
         "security audit",
         "authorization",
         "vulnerability",
-        "access control"
+        "access control",
+        "авторизация"
       ],
       "path": "skills/security-audit/SKILL.md"
     },
@@ -135,7 +144,8 @@
         "unit test",
         "integration test",
         "e2e",
-        "regression test"
+        "regression test",
+        "регрессия"
       ],
       "path": "skills/testing-engineering/SKILL.md"
     },
@@ -148,7 +158,8 @@
         "capacitor",
         "app store",
         "google play",
-        "mobile release"
+        "mobile release",
+        "мобильный релиз"
       ],
       "path": "skills/mobile-app-release/SKILL.md"
     },
@@ -161,7 +172,8 @@
         "seo",
         "sitemap",
         "canonical",
-        "indexing"
+        "indexing",
+        "индексация"
       ],
       "path": "skills/seo-optimization/SKILL.md"
     },
@@ -174,7 +186,8 @@
         "backend",
         "api endpoint",
         "transaction",
-        "database migration"
+        "database migration",
+        "миграция базы"
       ],
       "path": "skills/backend-engineering/SKILL.md"
     },
@@ -187,7 +200,8 @@
         "docker",
         "ci/cd",
         "deployment",
-        "container"
+        "container",
+        "деплой"
       ],
       "path": "skills/devops-engineering/SKILL.md"
     },
@@ -200,7 +214,8 @@
         "rag",
         "embedding",
         "pgvector",
-        "retrieval"
+        "retrieval",
+        "эмбеддинги"
       ],
       "path": "skills/rag-engineering/SKILL.md"
     },
@@ -213,7 +228,8 @@
         "saas",
         "activation",
         "retention",
-        "product analytics"
+        "product analytics",
+        "удержание"
       ],
       "path": "skills/saas-product/SKILL.md"
     },
@@ -226,7 +242,8 @@
         "3d model",
         "mesh",
         "uv mapping",
-        "gltf"
+        "gltf",
+        "текстуры"
       ],
       "path": "skills/game-3d/SKILL.md"
     },
@@ -239,7 +256,8 @@
         "aso",
         "store listing",
         "app screenshots",
-        "app keywords"
+        "app keywords",
+        "описание в магазине"
       ],
       "path": "skills/aso-optimization/SKILL.md"
     },
@@ -251,7 +269,8 @@
       "keywords": [
         "code review",
         "review diff",
-        "pull request review"
+        "pull request review",
+        "ревью кода"
       ],
       "path": "skills/code-review/SKILL.md"
     },
@@ -265,7 +284,8 @@
         "bug",
         "root cause",
         "crash",
-        "unexpected error"
+        "unexpected error",
+        "отладка"
       ],
       "path": "skills/debugging/SKILL.md"
     }
