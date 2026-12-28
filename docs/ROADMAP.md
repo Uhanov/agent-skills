@@ -44,3 +44,6 @@ Eight additional local analyzers and unit tests implemented (twelve total). See 
 
 ## Smart installation
 Implemented project-local preview/apply installer with explicit client profiles, subset selection, collision protection and idempotency tests. Actual client discovery and activation remain unverified.
+
+## Presentation 2.0
+Implemented registry-backed lifecycle reducer, duplicate suppression, compact Markdown snapshots, transition validation and tests. Native chat integration and orchestrator event wiring remain pending.

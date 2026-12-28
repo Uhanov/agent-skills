@@ -14,3 +14,5 @@ node tools/agent-skills/scripts/install.mjs --project . --client codex
 ```
 
 After reviewing the preview and obtaining any required permission, repeat with `--apply`. Optional `--skills game-feel,visual-qa` installs a subset. Copies complete skill directories, preserves existing content, blocks the entire apply on differing destination files, rejects symlink destinations, and reports identical copies as unchanged. It does not update global settings, install dependencies, or verify native activation. To update a conflicting copy, review differences and obtain explicit approval; no automatic overwrite. The AI chat should perform these steps on behalf of the user and test activation in the actual client.
+
+After setup, configure the agent to follow [skill presentation](PRESENTATION.md): show concise actual activation and outcome by default, using native indicators or Markdown. Do not add a separate model call for rendering.
