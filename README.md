@@ -18,3 +18,5 @@ Validate with `node scripts/validate.mjs` (Node.js 22+). See LICENSE.
 Each starter skill includes a workflow, a reference guide and an evaluation case. See [evaluation methodology](docs/EVALUATION.md).
 
 Research: [sources and attribution](docs/SOURCES.md). Each skill now includes three evaluation cases; real-client results remain pending.
+
+Development policies: [professional practices](docs/SKILL_DEVELOPMENT.md) and [token efficiency](docs/TOKEN_EFFICIENCY.md). These describe planned expansion, not completed functionality or measured savings.

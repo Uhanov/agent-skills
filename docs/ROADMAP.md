@@ -16,6 +16,15 @@
 - Test all four skills, multi-skill selection, failures, skipped checks and standalone operation in real coding clients. Verify that unrelated tasks do not announce unused skills.
 - Keep rich interactive cards in the future VS Code integration scope.
 
+## Advanced skill development (planned — before project integration)
+
+- Expand all four skills according to [professional practices and scope](SKILL_DEVELOPMENT.md).
+- Apply [token efficiency policy](TOKEN_EFFICIENCY.md) to every skill, registry, installer and presentation component.
+- Add focused references, practical examples, decision tables and deterministic tools only where they outperform generic instructions.
+- Strengthen structural validation, security review, registry, native discovery, installation and versioning.
+- Evaluate activation, quality, regressions, total token consumption and retries against no-skill and current-skill baselines.
+- Require evidence before claiming token savings or client compatibility.
+
 ## Next
 - Execute comparative evaluations and activation tests in real coding clients; refine from evidence.
 - Add Vue/Nuxt engineering, game audio, mobile release, SEO, RAG and security audit skills.
