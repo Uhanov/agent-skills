@@ -14,3 +14,5 @@ description: Help with Retrieval-augmented generation, embeddings, ranking and e
 Do not load unrelated skills or evaluation cases. Never sacrifice mandatory verification to save tokens.
 
 For complex diagnosis, selectively read [diagnostic decisions](references/diagnostics.md); skip for routine tasks.
+
+When the relevant evidence is available as JSON, use the [local analyzer](scripts/README.md) instead of manually calculating metrics. Do not collect unrelated data or treat the result as complete acceptance.

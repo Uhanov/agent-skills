@@ -38,3 +38,6 @@
 ## Diagnostic and composition expansion
 - Implemented: twenty-skill registry, bounded English/Russian keyword selection, primary/support roles, composition policy, sixteen focused diagnostic guides.
 - Pending: deeper examples, additional deterministic analyzers where useful, native client installation verification, actual orchestrator integration, comparative evaluation and release.
+
+## Deterministic tools expansion
+Eight additional local analyzers and unit tests implemented (twelve total). See [tools](TOOLS.md). Real project evidence collection and comparative token evaluation remain pending.
