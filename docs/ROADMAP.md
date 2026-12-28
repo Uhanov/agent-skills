@@ -1,10 +1,11 @@
 # Roadmap
 
-## Foundation
-- Starter skills, template, documentation and structural validation.
+## Foundation implemented
+- Four starter skills with workflows, reference guides and evaluation cases.
+- Template, documentation, structural validation and CI configuration.
 
 ## Next
-- Evaluate starter skills on real web and game tasks against a no-skill baseline.
+- Execute comparative evaluations on real web and game tasks; refine from observed failures.
 - Add Vue/Nuxt engineering, game audio, mobile release, SEO, RAG and security audit skills.
 - Test client-specific discovery and installation.
 - Optional Agent Orchestrator selection and provenance.

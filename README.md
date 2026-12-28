@@ -14,3 +14,5 @@ No mandatory paid APIs or runtime dependencies. Initial skills require practical
 [Installation](docs/INSTALLATION.md) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md)
 
 Validate with `node scripts/validate.mjs` (Node.js 22+). See LICENSE.
+
+Each starter skill includes a workflow, a reference guide and an evaluation case. See [evaluation methodology](docs/EVALUATION.md).

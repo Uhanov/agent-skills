@@ -1,10 +1,20 @@
 ---
 name: frontend-design
-description: Design or refine web and mobile interfaces, layouts, components, typography and visual hierarchy.
+description: Design and refine responsive interfaces, components, visual hierarchy and interaction states. Use for UI creation or redesign, not backend-only work.
 ---
 
 # frontend-design
 
-## Workflow and verification
+## Workflow
 
-Inspect existing design tokens, components, screenshots and user flows. Identify the primary action and information hierarchy. Reuse the existing component library; avoid decorative clutter, arbitrary gradients and inconsistent spacing. Design loading, empty, error, disabled and focus states. Implement responsive layouts and accessible contrast, keyboard navigation and reduced motion. Verify desktop and mobile screenshots against the requested outcome. Report remaining visual issues and evidence; never claim visual review without viewing screenshots.
+1. Inspect project rules, existing components, tokens, screenshots and target user flow. Identify primary action, constraints and acceptance criteria.
+2. Establish hierarchy using typography, spacing and alignment before decoration. Prefer existing primitives and semantic tokens. Avoid invented branding or unnecessary panels.
+3. Implement the smallest coherent change; cover loading, empty, error, disabled, focus and success states where applicable.
+4. Verify narrow and wide layouts, keyboard operation, contrast, zoom and reduced motion. Use actual screenshots when available.
+5. Report evidence and unresolved issues. Do not equate passing tests with visual quality.
+
+## Supporting material
+
+Read [the reference guide](references/guide.md) when detailed checks are needed. Use [the evaluation case](evals/case.md) for skill assessment, not as a mandatory production task.
+
+Respect project rules, user scope and tool permissions. Report blocked verification explicitly.
