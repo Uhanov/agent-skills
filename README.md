@@ -1,6 +1,45 @@
 # Agent Skills
 
-An open library of original, portable skills for AI coding agents. Independent of [Agent Orchestrator](https://github.com/Uhanov/agent-orchestrator), with optional future integration.
+An open library of original, portable skills for AI coding agents, designed around **Token Efficiency First**. Independent of [Agent Orchestrator](https://github.com/Uhanov/agent-orchestrator), with optional future integration.
+
+## Token Efficiency First
+
+The goal is better accepted results with fewer total tokens, not longer prompts.
+
+- Compact skill instructions and progressive disclosure of specialized references.
+- Load only skills and materials relevant to the current task.
+- Prefer native skill discovery and deterministic local tools over unnecessary model calls.
+- Reuse evidence, minimize repeated context and avoid unnecessary verification loops without weakening required quality gates.
+
+See the [token efficiency policy](docs/TOKEN_EFFICIENCY.md). Actual token savings are not yet benchmarked.
+
+## Quick start — AI coding chat (recommended)
+
+Open your project in a coding agent with workspace and terminal access, such as Codex, Claude Code or Cursor, and paste:
+
+```text
+Set up Agent Skills in this project from https://github.com/Uhanov/agent-skills.
+Read docs/INSTALLATION.md from that repository and follow the project's rules.
+Add the library as a Git submodule at tools/agent-skills if appropriate,
+or use an existing installation. Inspect the skills and configure native
+skill discovery for this AI client where supported. Otherwise, configure
+the project's agent instructions to discover relevant skills and read
+only their SKILL.md and necessary references when working on tasks.
+Preserve existing instructions and ask before any action requiring approval.
+Verify the setup and report what is available and any limitations.
+```
+
+Then describe your development tasks normally. No separate skill-selection prompt should be necessary once discovery is configured correctly. Automatic activation depends on the client and configuration; cross-client compatibility is still being evaluated.
+
+## Manual installation
+
+Alternatively, clone the library or add it as a submodule:
+
+```sh
+git submodule add https://github.com/Uhanov/agent-skills.git tools/agent-skills
+```
+
+Follow [Installation](docs/INSTALLATION.md) for client-specific discovery or explicit skill loading.
 
 ## Starter skills
 
@@ -9,14 +48,10 @@ An open library of original, portable skills for AI coding agents. Independent o
 - [game-feel](skills/game-feel/SKILL.md)
 - [game-balancing](skills/game-balancing/SKILL.md)
 
-No mandatory paid APIs or runtime dependencies. Initial skills require practical evaluation before production recommendations.
+No mandatory paid APIs or runtime dependencies. Each skill includes a workflow, a reference guide and three evaluation cases. Practical evaluation is pending.
 
-[Installation](docs/INSTALLATION.md) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+## Development
+
+[Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Evaluation methodology](docs/EVALUATION.md) · [Sources and attribution](docs/SOURCES.md) · [Professional practices](docs/SKILL_DEVELOPMENT.md)
 
 Validate with `node scripts/validate.mjs` (Node.js 22+). See LICENSE.
-
-Each starter skill includes a workflow, a reference guide and an evaluation case. See [evaluation methodology](docs/EVALUATION.md).
-
-Research: [sources and attribution](docs/SOURCES.md). Each skill now includes three evaluation cases; real-client results remain pending.
-
-Development policies: [professional practices](docs/SKILL_DEVELOPMENT.md) and [token efficiency](docs/TOKEN_EFFICIENCY.md). These describe planned expansion, not completed functionality or measured savings.
