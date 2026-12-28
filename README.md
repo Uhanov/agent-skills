@@ -22,7 +22,9 @@ Set up Agent Skills in this project from https://github.com/Uhanov/agent-skills.
 Read docs/INSTALLATION.md from that repository and follow the project's rules.
 Add the library as a Git submodule at tools/agent-skills if appropriate,
 or use an existing installation. Inspect the skills and configure native
-skill discovery for this AI client where supported. Otherwise, configure
+skill discovery for this AI client where supported. Use scripts/install.mjs
+with the verified client profile: preview first, then apply with permission.
+Otherwise, configure
 the project's agent instructions to discover relevant skills and read
 only their SKILL.md and necessary references when working on tasks.
 Preserve existing instructions and ask before any action requiring approval.
@@ -39,7 +41,13 @@ Alternatively, clone the library or add it as a submodule:
 git submodule add https://github.com/Uhanov/agent-skills.git tools/agent-skills
 ```
 
-Follow [Installation](docs/INSTALLATION.md) for client-specific discovery or explicit skill loading.
+Preview the project-local installer (example for Codex):
+
+```sh
+node tools/agent-skills/scripts/install.mjs --project . --client codex
+```
+
+Review the preview, then repeat with `--apply`. Follow [Installation](docs/INSTALLATION.md) for client-specific discovery and activation verification.
 
 ## Skills
 
