@@ -4,6 +4,18 @@
 - Four usable instruction-based skills with domain references, decision workflows and three evaluation cases each.
 - Structural validation and CI configuration.
 
+## Skill Presentation Layer (planned — before project integration)
+
+- Show automatically selected skills in the coding chat by default, without requiring an extra user prompt.
+- Define shared display metadata for each skill: stable ID, display name, icon and accent color, with accessible plain-text fallbacks.
+- Announce the reason for selection and actual activation; distinguish Selected, Running, Completed, Failed and Skipped.
+- Show meaningful phase changes and a concise final outcome with evidence and limitations. Avoid fabricated progress, activation or successful checks.
+- Use compact Markdown in ordinary chats and native skill indicators where supported. Do not assume control over the host chat UI or live message updates.
+- Define versioned structured skill lifecycle events for optional Agent Orchestrator integration and future VS Code cards; keep standalone use supported.
+- Preserve the standard SKILL.md format and avoid extra dependencies or mandatory paid services.
+- Test all four skills, multi-skill selection, failures, skipped checks and standalone operation in real coding clients. Verify that unrelated tasks do not announce unused skills.
+- Keep rich interactive cards in the future VS Code integration scope.
+
 ## Next
 - Execute comparative evaluations and activation tests in real coding clients; refine from evidence.
 - Add Vue/Nuxt engineering, game audio, mobile release, SEO, RAG and security audit skills.
