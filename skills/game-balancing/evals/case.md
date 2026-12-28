@@ -1,7 +1,19 @@
-# Evaluation case
+# Evaluation cases
 
-Task: Tune a difficulty spike using existing seeded simulation.
+## 1. Tune a difficulty spike using seeded simulations
 
-Acceptance: Uses paired baseline, reports distributions and assumptions, preserves invariants, distinguishes simulation from human validation.
+Acceptance: Paired baseline and candidate; per-level outcomes, timeouts and invariants reported.
 
-Run against the same starting revision and constraints with and without the skill. Record evidence, defects, owner interventions, elapsed time and reported token usage. Do not score unavailable metrics as zero. No evaluation result is claimed here.
+## 2. Audit repeatable level rewards
+
+Acceptance: Sources/sinks and exploit loops checked; no unauthorized economy changes.
+
+## 3. Investigate allegedly impossible puzzle states
+
+Acceptance: Distinguishes proven impossibility from sampled failures; reproduces seeds and policies.
+
+For each case run baseline and skill-enabled variants with identical starting revision, model, permissions and task. Record evidence, regressions, time and reported tokens. Score each acceptance criterion pass/fail/unverified. No results claimed.
+
+## Activation checks
+
+The three tasks above should activate this skill. A backend-only database migration with no UI or game impact should not. Test automatic activation separately from explicit invocation.

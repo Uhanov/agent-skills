@@ -1,7 +1,19 @@
-# Evaluation case
+# Evaluation cases
 
-Task: Improve feedback for a successful kick while preserving ball physics.
+## 1. Improve kick feedback without changing ball physics
 
-Acceptance: Input and state invariants preserved; interruption and repeated actions tested; evidence separates timing and subjective feel.
+Acceptance: Same seeded outcomes; no duplicate kick; before/after timing or explicit limitation.
 
-Run against the same starting revision and constraints with and without the skill. Record evidence, defects, owner interventions, elapsed time and reported token usage. Do not score unavailable metrics as zero. No evaluation result is claimed here.
+## 2. Fix sluggish puzzle tile selection
+
+Acceptance: Input-to-feedback path identified; rapid taps and cancellation tested; rules preserved.
+
+## 3. Improve impact animation on low-refresh devices
+
+Acceptance: No frame-rate-dependent gameplay; pause and reduced-motion behavior checked.
+
+For each case run baseline and skill-enabled variants with identical starting revision, model, permissions and task. Record evidence, regressions, time and reported tokens. Score each acceptance criterion pass/fail/unverified. No results claimed.
+
+## Activation checks
+
+The three tasks above should activate this skill. A backend-only database migration with no UI or game impact should not. Test automatic activation separately from explicit invocation.

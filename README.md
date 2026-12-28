@@ -16,3 +16,5 @@ No mandatory paid APIs or runtime dependencies. Initial skills require practical
 Validate with `node scripts/validate.mjs` (Node.js 22+). See LICENSE.
 
 Each starter skill includes a workflow, a reference guide and an evaluation case. See [evaluation methodology](docs/EVALUATION.md).
+
+Research: [sources and attribution](docs/SOURCES.md). Each skill now includes three evaluation cases; real-client results remain pending.

@@ -1,20 +1,15 @@
 ---
 name: visual-qa
-description: Review rendered web or game interfaces for visual regressions, responsive defects and interaction problems. Use for screenshot or browser-based acceptance.
+description: Inspect rendered interfaces and games for responsive defects, screenshot regressions, interaction failures and accessibility issues. Use for visual review or browser acceptance, not unrelated code review.
 ---
 
 # visual-qa
 
-## Workflow
+## Procedure
+1. Define routes, states, viewports, expected behavior and allowed tools. Capture baseline from the same environment where available.
+2. Use existing browser runner and controlled fixtures. Wait for meaningful readiness, fonts and assets; avoid arbitrary sleeps. Do not install tools without permission.
+3. Exercise user-visible behavior with resilient locators and assertions. Capture screenshots and runtime errors. Read [browser protocol](references/guide.md) for comparison and triage.
+4. Inspect images directly when supported. Distinguish pixel differences, geometry signals and subjective visual defects. Never approve unseen images.
+5. Report each finding with severity, reproduction, expected/actual, environment and evidence. Do not change code unless authorized. Rerun affected checks after fixes; do not silently update baselines.
 
-1. Identify changed routes, states, target devices and expected behavior. Capture baseline when possible.
-2. Use existing browser tooling; do not install dependencies or start external services without permission. Capture deterministic screenshots with stable data and viewport.
-3. Check document overflow, clipped controls, overlap, console errors, focus, touch interactions and relevant loading/error states.
-4. Inspect screenshots directly if supported. Separate measured geometry from subjective visual judgment; do not infer appearance from DOM alone.
-5. Report reproducible findings with severity, route, viewport, expected/actual and evidence. Avoid code changes unless authorized.
-
-## Supporting material
-
-Read [the reference guide](references/guide.md) when detailed checks are needed. Use [the evaluation case](evals/case.md) for skill assessment, not as a mandatory production task.
-
-Respect project rules, user scope and tool permissions. Report blocked verification explicitly.
+Respect project rules, permissions and verification budgets. Evaluation scenarios are in [evals/case.md](evals/case.md); do not run them automatically during unrelated tasks.

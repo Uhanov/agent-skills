@@ -1,5 +1,9 @@
-# Evidence protocol
-
-Record browser, viewport, device scale, route, state and screenshot path. Use identical fixtures for comparison. Disable nondeterministic animation only when it is not the subject of testing. A document scrollWidth greater than clientWidth is a signal, not proof of a defect; intentional scrolling regions are valid. Inspect overlays, fixed headers, safe areas, long localized text and keyboard focus.
-
-Severity: blocker prevents primary flow; major materially impairs use; minor cosmetic or localized. Do not invent findings. Mark screenshot inspection unavailable if the client cannot view images. Redact personal data from shared evidence.
+# Browser protocol
+Use isolated browser contexts and stable test data. Match OS, browser version, fonts, viewport and device scale between baseline and candidate. Use role/label locators and retrying assertions. In Playwright, use toHaveScreenshot for stable visual snapshots; review new baselines before accepting. Mask only known volatile regions, never the subject of the test. Capture console errors, page errors and relevant failed requests separately; third-party noise is not automatically a product defect.
+## Matrix
+Cover desktop and mobile, primary interaction, long text, loading/error/empty states, overlays, focus, scroll and safe areas where relevant. Check document overflow but distinguish intentional horizontal regions. For canvas games, inspect rendered frames and test input/state independently.
+## Finding format
+Severity (blocker/major/minor), route/state, viewport, steps, expected, actual, screenshot or trace, reproducibility. If no image viewer exists, mark visual judgment unavailable. Keep artifacts local unless sharing is authorized.
+## Sources
+- https://playwright.dev/docs/best-practices
+- https://playwright.dev/docs/test-snapshots

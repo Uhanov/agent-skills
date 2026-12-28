@@ -1,20 +1,15 @@
 ---
 name: game-balancing
-description: Evaluate and tune game difficulty, progression, scoring and economy with reproducible simulations. Use for balancing, not cosmetic-only changes.
+description: Analyze and tune game difficulty, level progression, scoring, rewards and resource economies using reproducible simulations and playtesting. Use for balance changes, not cosmetic-only tasks.
 ---
 
 # game-balancing
 
-## Workflow
+## Procedure
+1. Read game rules and invariants. Define desired player experience, target cohort, measurable outcomes and constraints before tuning.
+2. Establish baseline by level and player policy. Use fixed seeds, representative heuristics, explicit timeout and edge cases. Keep evaluation seeds separate from tuning.
+3. Diagnose failure causes, difficulty spikes, dominant strategies, resource starvation and exploit loops. Read [balance protocol](references/guide.md) for metrics and comparisons.
+4. Change one coherent parameter group at a time; compare paired scenarios with unchanged policies. Preserve rules, deterministic behavior and regression tests.
+5. Report sample sizes, denominators, distributions, uncertainty and tradeoffs. If simulator or telemetry is unavailable, state what remains unverified. Human playtesting is required for claims about enjoyment.
 
-1. Read rules, invariants, target audience and progression constraints. Define measurable outcomes before tuning.
-2. Establish baseline using fixed seeds and representative player policies. Include edge cases and exploit attempts.
-3. Inspect win rates, completion time, resource consumption and distribution tails by level and policy. Do not optimize averages alone.
-4. Change one parameter group at a time; compare paired seeds. Preserve deterministic rules and regression tests.
-5. Report sample sizes, seed selection, policy assumptions, uncertainty, tradeoffs and human playtest needs.
-
-## Supporting material
-
-Read [the reference guide](references/guide.md) when detailed checks are needed. Use [the evaluation case](evals/case.md) for skill assessment, not as a mandatory production task.
-
-Respect project rules, user scope and tool permissions. Report blocked verification explicitly.
+Respect project rules, permissions and verification budgets. Evaluation scenarios are in [evals/case.md](evals/case.md); do not run them automatically during unrelated tasks.

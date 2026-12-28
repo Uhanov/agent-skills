@@ -1,20 +1,15 @@
 ---
 name: game-feel
-description: Improve game input responsiveness, feedback, animation, audio cues and perceived polish. Use for interaction tuning, not difficulty or economy changes alone.
+description: Improve game controls, responsiveness, animation, impact, sound and haptic feedback. Use for action or puzzle interaction polish, not economy tuning alone.
 ---
 
 # game-feel
 
-## Workflow
+## Procedure
+1. Identify player intent, accepted input, simulation event, first feedback, impact and recovery. Capture baseline and define the desired feel in observable terms.
+2. Trace the interaction across input, simulation, rendering and audio. Determine whether the problem is latency, mapping, motion, feedback or state handling.
+3. Tune the smallest relevant layer. Keep cosmetic effects independent of authoritative gameplay. Read [interaction guide](references/guide.md) for timing and interruption checks.
+4. Verify repeat input, cancel, pause/resume, low frame rate, touch/desktop, mute and reduced motion where applicable. Preserve gameplay invariants unless explicitly changing rules.
+5. Compare identical scenarios before and after; report measured timing separately from perceived feel. If no runtime is available, mark feel unverified.
 
-1. Read game rules and separate simulation, input, rendering and audio. Establish a reproducible interaction and baseline.
-2. Trace input to simulation to rendered feedback. Measure timing if instrumentation exists; avoid claiming latency from frame rate alone.
-3. Tune anticipation, impact and recovery without delaying input or changing rules unintentionally. Prefer small reversible parameter changes.
-4. Test repeated input, interruption, pause/resume, touch and desktop, mute and reduced motion. Preserve deterministic gameplay and performance budgets.
-5. Compare before/after evidence and report subjective observations separately from measured results.
-
-## Supporting material
-
-Read [the reference guide](references/guide.md) when detailed checks are needed. Use [the evaluation case](evals/case.md) for skill assessment, not as a mandatory production task.
-
-Respect project rules, user scope and tool permissions. Report blocked verification explicitly.
+Respect project rules, permissions and verification budgets. Evaluation scenarios are in [evals/case.md](evals/case.md); do not run them automatically during unrelated tasks.
