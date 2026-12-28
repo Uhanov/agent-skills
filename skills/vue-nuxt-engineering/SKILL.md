@@ -12,3 +12,5 @@ description: Help with Vue 3, Nuxt, SSR, hydration, composables and reactive sta
 5. Announce **Vue/Nuxt Engineering — Running** only when activated; finish with Completed, Failed or Skipped and a concise reason. Prefer native indicators, avoid duplication.
 
 Do not load unrelated skills or evaluation cases. Never sacrifice mandatory verification to save tokens.
+
+For complex diagnosis, selectively read [diagnostic decisions](references/diagnostics.md); skip for routine tasks.

@@ -12,3 +12,5 @@ description: Help with Profiling, runtime latency, memory, bundle size and web p
 5. Announce **Performance Optimization — Running** only when activated; finish with Completed, Failed or Skipped and a concise reason. Prefer native indicators, avoid duplication.
 
 Do not load unrelated skills or evaluation cases. Never sacrifice mandatory verification to save tokens.
+
+For complex diagnosis, selectively read [diagnostic decisions](references/diagnostics.md); skip for routine tasks.
