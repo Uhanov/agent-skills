@@ -41,12 +41,29 @@ git submodule add https://github.com/Uhanov/agent-skills.git tools/agent-skills
 
 Follow [Installation](docs/INSTALLATION.md) for client-specific discovery or explicit skill loading.
 
-## Starter skills
+## Skills
 
 - [frontend-design](skills/frontend-design/SKILL.md)
 - [visual-qa](skills/visual-qa/SKILL.md)
 - [game-feel](skills/game-feel/SKILL.md)
 - [game-balancing](skills/game-balancing/SKILL.md)
+
+- [Vue/Nuxt Engineering](skills/vue-nuxt-engineering/SKILL.md)
+- [Performance Optimization](skills/performance-optimization/SKILL.md)
+- [Game Audio](skills/game-audio/SKILL.md)
+- [Game Level Design](skills/game-level-design/SKILL.md)
+- [Security Audit](skills/security-audit/SKILL.md)
+- [Testing Engineering](skills/testing-engineering/SKILL.md)
+- [Mobile App Release](skills/mobile-app-release/SKILL.md)
+- [SEO Optimization](skills/seo-optimization/SKILL.md)
+- [Backend Engineering](skills/backend-engineering/SKILL.md)
+- [DevOps Engineering](skills/devops-engineering/SKILL.md)
+- [RAG Engineering](skills/rag-engineering/SKILL.md)
+- [SaaS Product](skills/saas-product/SKILL.md)
+- [Game 3D](skills/game-3d/SKILL.md)
+- [ASO Optimization](skills/aso-optimization/SKILL.md)
+- [Code Review](skills/code-review/SKILL.md)
+- [Debugging](skills/debugging/SKILL.md)
 
 No mandatory paid APIs or runtime dependencies. Each skill includes a workflow, a reference guide and three evaluation cases. Practical evaluation is pending.
 

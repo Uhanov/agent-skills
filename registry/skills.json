@@ -60,6 +60,214 @@
         "simulation"
       ],
       "path": "skills/game-balancing/SKILL.md"
+    },
+    {
+      "id": "vue-nuxt-engineering",
+      "name": "Vue/Nuxt Engineering",
+      "icon": "code",
+      "color": "#16a34a",
+      "keywords": [
+        "vue",
+        "nuxt",
+        "hydration",
+        "pinia"
+      ],
+      "path": "skills/vue-nuxt-engineering/SKILL.md"
+    },
+    {
+      "id": "performance-optimization",
+      "name": "Performance Optimization",
+      "icon": "gauge",
+      "color": "#2563eb",
+      "keywords": [
+        "performance",
+        "profiling",
+        "memory leak",
+        "bundle size"
+      ],
+      "path": "skills/performance-optimization/SKILL.md"
+    },
+    {
+      "id": "game-audio",
+      "name": "Game Audio",
+      "icon": "volume-2",
+      "color": "#d97706",
+      "keywords": [
+        "game audio",
+        "sound effect",
+        "music playback",
+        "audio feedback"
+      ],
+      "path": "skills/game-audio/SKILL.md"
+    },
+    {
+      "id": "game-level-design",
+      "name": "Game Level Design",
+      "icon": "map",
+      "color": "#059669",
+      "keywords": [
+        "level design",
+        "onboarding level",
+        "encounter",
+        "level progression"
+      ],
+      "path": "skills/game-level-design/SKILL.md"
+    },
+    {
+      "id": "security-audit",
+      "name": "Security Audit",
+      "icon": "shield",
+      "color": "#dc2626",
+      "keywords": [
+        "security audit",
+        "authorization",
+        "vulnerability",
+        "access control"
+      ],
+      "path": "skills/security-audit/SKILL.md"
+    },
+    {
+      "id": "testing-engineering",
+      "name": "Testing Engineering",
+      "icon": "flask-conical",
+      "color": "#2563eb",
+      "keywords": [
+        "unit test",
+        "integration test",
+        "e2e",
+        "regression test"
+      ],
+      "path": "skills/testing-engineering/SKILL.md"
+    },
+    {
+      "id": "mobile-app-release",
+      "name": "Mobile App Release",
+      "icon": "smartphone",
+      "color": "#7c3aed",
+      "keywords": [
+        "capacitor",
+        "app store",
+        "google play",
+        "mobile release"
+      ],
+      "path": "skills/mobile-app-release/SKILL.md"
+    },
+    {
+      "id": "seo-optimization",
+      "name": "SEO Optimization",
+      "icon": "search",
+      "color": "#0891b2",
+      "keywords": [
+        "seo",
+        "sitemap",
+        "canonical",
+        "indexing"
+      ],
+      "path": "skills/seo-optimization/SKILL.md"
+    },
+    {
+      "id": "backend-engineering",
+      "name": "Backend Engineering",
+      "icon": "server",
+      "color": "#475569",
+      "keywords": [
+        "backend",
+        "api endpoint",
+        "transaction",
+        "database migration"
+      ],
+      "path": "skills/backend-engineering/SKILL.md"
+    },
+    {
+      "id": "devops-engineering",
+      "name": "DevOps Engineering",
+      "icon": "container",
+      "color": "#0d9488",
+      "keywords": [
+        "docker",
+        "ci/cd",
+        "deployment",
+        "container"
+      ],
+      "path": "skills/devops-engineering/SKILL.md"
+    },
+    {
+      "id": "rag-engineering",
+      "name": "RAG Engineering",
+      "icon": "database",
+      "color": "#9333ea",
+      "keywords": [
+        "rag",
+        "embedding",
+        "pgvector",
+        "retrieval"
+      ],
+      "path": "skills/rag-engineering/SKILL.md"
+    },
+    {
+      "id": "saas-product",
+      "name": "SaaS Product",
+      "icon": "chart-line",
+      "color": "#2563eb",
+      "keywords": [
+        "saas",
+        "activation",
+        "retention",
+        "product analytics"
+      ],
+      "path": "skills/saas-product/SKILL.md"
+    },
+    {
+      "id": "game-3d",
+      "name": "Game 3D",
+      "icon": "box",
+      "color": "#7c3aed",
+      "keywords": [
+        "3d model",
+        "mesh",
+        "uv mapping",
+        "gltf"
+      ],
+      "path": "skills/game-3d/SKILL.md"
+    },
+    {
+      "id": "aso-optimization",
+      "name": "ASO Optimization",
+      "icon": "store",
+      "color": "#db2777",
+      "keywords": [
+        "aso",
+        "store listing",
+        "app screenshots",
+        "app keywords"
+      ],
+      "path": "skills/aso-optimization/SKILL.md"
+    },
+    {
+      "id": "code-review",
+      "name": "Code Review",
+      "icon": "git-pull-request",
+      "color": "#475569",
+      "keywords": [
+        "code review",
+        "review diff",
+        "pull request review"
+      ],
+      "path": "skills/code-review/SKILL.md"
+    },
+    {
+      "id": "debugging",
+      "name": "Debugging",
+      "icon": "bug",
+      "color": "#dc2626",
+      "keywords": [
+        "debug",
+        "bug",
+        "root cause",
+        "crash",
+        "unexpected error"
+      ],
+      "path": "skills/debugging/SKILL.md"
     }
   ]
 }

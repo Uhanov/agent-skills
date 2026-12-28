@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync,readdirSync} from 'node:fs';
+const root=new URL('../',import.meta.url);const registry=JSON.parse(readFileSync(new URL('registry/skills.json',root),'utf8'));
+test('registry matches skill directories and required resources',()=>{const dirs=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>x.name).sort();assert.deepEqual(registry.skills.map(x=>x.id).sort(),dirs);for(const s of registry.skills){const body=readFileSync(new URL(s.path,root),'utf8');assert.ok(body.startsWith('---\nname: '+s.id+'\n'));for(const m of body.matchAll(/\]\(([^)]+)\)/g)){if(!m[1].includes('://'))readFileSync(new URL(m[1],new URL(s.path,root)));}}});
