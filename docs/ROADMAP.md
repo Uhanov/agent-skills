@@ -41,3 +41,6 @@
 
 ## Deterministic tools expansion
 Eight additional local analyzers and unit tests implemented (twelve total). See [tools](TOOLS.md). Real project evidence collection and comparative token evaluation remain pending.
+
+## Smart installation
+Implemented project-local preview/apply installer with explicit client profiles, subset selection, collision protection and idempotency tests. Actual client discovery and activation remain unverified.
