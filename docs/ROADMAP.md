@@ -50,3 +50,6 @@ Implemented registry-backed lifecycle reducer, duplicate suppression, compact Ma
 
 ## Smart Discovery 2.0
 Implemented Unicode word/phrase matching, phrase ranking, expanded EN/RU/DE vocabulary and explicit exclusions with regression tests. Semantic intent remains host responsibility; real-client evaluation pending.
+
+## Standalone release preparation
+Keep Agent Skills and Agent Orchestrator independent. Optional integration is not a standalone release dependency. Candidate version 1.0.0-rc.1, cross-platform CI and [release checklist](RELEASE_CHECKLIST.md). Stable publication requires acceptance evidence and owner approval.

@@ -75,6 +75,10 @@ Review the preview, then repeat with `--apply`. Follow [Installation](docs/INSTA
 
 No mandatory paid APIs or runtime dependencies. Each skill includes a workflow, a reference guide and three evaluation cases. Practical evaluation is pending.
 
+## Release status
+
+Release candidate `1.0.0-rc.1` (version marker, not a published stable release). See [release checklist](docs/RELEASE_CHECKLIST.md) and [changelog](CHANGELOG.md). Agent Orchestrator is optional and is not required for installation or use.
+
 ## Development
 
 [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Evaluation methodology](docs/EVALUATION.md) · [Sources and attribution](docs/SOURCES.md) · [Professional practices](docs/SKILL_DEVELOPMENT.md)
